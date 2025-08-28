@@ -1,0 +1,8 @@
+import random
+
+def generate_random_code():
+    alphabet = 'abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789'
+    random_code = ''.join(random.choice(alphabet) for i in range(15))
+    return random_code
+
+print(generate_random_code())
